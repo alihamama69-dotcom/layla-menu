@@ -1,0 +1,8 @@
+{
+  "name": "Remix ليلى — مطعم وكافيه | المنيو الرقمي",
+  "description": "المنيو الرقمي التفاعلي لمطعم وكافيه ليلى (Layla) — قهوة مختصة، فطور شرقي، أطباق رئيسية، حلويات وأراكيل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
