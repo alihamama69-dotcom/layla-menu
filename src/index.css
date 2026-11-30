@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --layla-bg: #132A22;
+    --layla-surface: #1B3B30;
+    --layla-surface-elevated: #214639;
+    --layla-gold: #F4C430;
+    --layla-gold-bright: #FFD147;
+    --layla-taxi-red: #B91C1C;
+    --layla-cream: #F5F2EB;
+    --layla-muted: #B8C4BE;
+  }
+
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #132A22;
+    color: #F5F2EB;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #132A22;
+    color: #F5F2EB;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Cairo', system-ui, sans-serif;
+  }
+
+  .font-display-arabic {
+    font-family: 'Amiri', 'Cairo', Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide horizontal scrollbar for category rail while preserving touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
