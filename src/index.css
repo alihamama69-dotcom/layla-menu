@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --layla-bg: #132A22;
+    --layla-surface: #1B3B30;
+    --layla-surface-elevated: #214639;
+    --layla-gold: #F4C430;
+    --layla-gold-bright: #FFD147;
+    --layla-taxi-red: #B91C1C;
+    --layla-cream: #F5F2EB;
+    --layla-muted: #B8C4BE;
+  }
+
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #132A22;
+    color: #F5F2EB;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #132A22;
+    color: #F5F2EB;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Cairo', system-ui, sans-serif;
+  }
+
+  .font-display-arabic {
+    font-family: 'Amiri', 'Cairo', Georgia, serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide horizontal scrollbar for category rail while preserving touch scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes laylaSwayA {
+  0%, 100% {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: rotate(2.4deg);
+  }
+}
+
+@keyframes laylaSwayB {
+  0%, 100% {
+    transform: rotate(2deg);
+  }
+  50% {
+    transform: rotate(-2.5deg);
+  }
+}
+
+@keyframes laylaTwinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes laylaSnowFall {
+  0% {
+    transform: translate3d(0, -14px, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: var(--snow-opacity, 0.25);
+  }
+  50% {
+    transform: translate3d(var(--snow-drift, 10px), 135px, 0);
+  }
+  85% {
+    opacity: var(--snow-opacity, 0.25);
+  }
+  100% {
+    transform: translate3d(calc(var(--snow-drift, 10px) * -0.6), 290px, 0);
+    opacity: 0;
+  }
+}
+
+.layla-ornament-sway-a {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: laylaSwayA 5.8s ease-in-out infinite;
+}
+
+.layla-ornament-sway-b {
+  transform-box: fill-box;
+  transform-origin: top center;
+  animation: laylaSwayB 7.2s ease-in-out infinite;
+}
+
+.layla-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: laylaTwinkle 3.8s ease-in-out infinite;
+}
+
+.layla-snowflake {
+  animation: laylaSnowFall var(--snow-dur, 11s) linear infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
