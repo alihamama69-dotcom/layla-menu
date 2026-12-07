@@ -73,7 +73,7 @@ const RESTAURANT_CONFIG = {
   },
 
   // رقم الواتساب بصيغة دولية بدون + أو أصفار بادئة (مثال سوريا: 9639XXXXXXXX)
-  whatsappNumber: '963900000000',
+  whatsappNumber: '9647871479501',
 
   // كلمة مرور لوحة التحكم (#admin)
   adminPassword: 'layla2026',
